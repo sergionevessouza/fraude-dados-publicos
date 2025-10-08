@@ -1,0 +1,20 @@
+📚 Documentação dos Notebooks
+
+- `01_eda.ipynb`**:  
+  - Análise da distribuição de fraudes  
+  - Correlação entre variáveis  
+  - Padrões temporais de transações
+
+- `02_modelagem.ipynb`**:  
+  - Balanceamento com SMOTE  
+  - Treinamento com Random Forest e XGBoost  
+  - Avaliação com ROC AUC e F1-score
+
+✅ Publicação no GitHub
+
+1. Crie um repositório novo no GitHub com nome: `fraude-dados-publicos`
+2. Clone o repositório localmente:
+   ```bash
+   git clone https://github.com/seu-usuario/fraude-dados-publicos.git
+
+

@@ -1,0 +1,32 @@
+📌 Insights Iniciais
+Fraudes representam apenas 0.17% das transações, exigindo técnicas de balanceamento como SMOTE.
+
+Transações fraudulentas tendem a ocorrer em horários específicos, o que pode ser explorado como variável preditiva.
+
+Variáveis como V14 e V17 têm alta correlação com a classe de fraude, sugerindo relevância para modelagem.
+
+------------------------------------------------------------------------------------------------------------------
+📌 Observações
+SMOTE ajuda a lidar com o desbalanceamento extremo (menos de 0.2% de fraudes).
+
+Random Forest é robusto e fácil de interpretar.
+
+XGBoost tende a ter melhor performance em dados tabulares, especialmente com ajuste fino de hiperparâmetros.
+
+ROC AUC é uma métrica importante para avaliar modelos em problemas de classificação desbalanceada.
+------------------------------------------------------------------------------------------------------------------
+Recursos do Dashboard
+Filtros interativos por valor, hora e tipo de transação (fraude ou não).
+
+Mapa de calor geográfico com transações simuladas em São Paulo.
+
+Gráfico de dispersão temporal para identificar padrões suspeitos.
+
+Tabela dinâmica com os dados filtrados.
+------------------------------------------------------------------------------------------------------------------
+Faça o commit e push
+git add .
+git commit -m "Projeto de detecção de fraudes com EDA, modelagem e dashboard"
+git push origin main
+------------------------------------------------------------------------------------------------------------------
+

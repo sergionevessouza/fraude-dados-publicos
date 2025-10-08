@@ -1,0 +1,12 @@
+
+---
+
+### ?? Próximos Passos
+
+1. **Baixe o dataset do Kaggle** e salve em `data/creditcard.csv`.
+2. **Crie o notebook de EDA** com gráficos de distribuição, correlação e análise temporal.
+3. **Implemente os modelos** em `notebooks/02_modelagem.ipynb`, testando Random Forest e XGBoost.
+4. **Monte o dashboard** com alertas de risco e filtros por valor, tempo e localização.
+5. **Publique no GitHub** com README completo e documentação dos notebooks.
+
+Se quiser, posso te ajudar a escrever o código inicial do dashboard ou preparar os notebooks. Qual parte você prefere começar agora?

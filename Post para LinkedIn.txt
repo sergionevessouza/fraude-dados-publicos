@@ -1,0 +1,15 @@
+?? Projeto novo no ar: Detecção de Fraudes Financeiras com Dados Públicos ??
+
+Utilizando um dataset realista de transações de cartão de crédito, construí um pipeline completo de análise e modelagem preditiva para identificar fraudes com alta precisão.
+
+? EDA com insights temporais e comportamentais  
+? Modelos com Random Forest e XGBoost + SMOTE  
+? Dashboard interativo com filtros e alertas de risco  
+? Publicado no GitHub e acessível via Streamlit Cloud
+
+?? Repositório: github.com/seu-usuario/fraude-dados-publicos  
+?? Dashboard: seu-usuario.streamlit.app
+
+Esse projeto é ideal para quem quer entender como aplicar ciência de dados em cenários críticos e reais. Feedbacks são super bem-vindos!
+
+#DataScience #MachineLearning #FraudeFinanceira #Streamlit #GitHub #Python #XGBoost #RandomForest

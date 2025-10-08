@@ -1,0 +1,3 @@
+Projeto completo de detecção de fraudes financeiras utilizando dados públicos simulados. Inclui análise exploratória (EDA), modelagem preditiva com Random Forest e XGBoost, balanceamento com SMOTE, e um dashboard interativo em Streamlit com filtros por valor, hora e localização.
+
+Ideal para demonstrar habilidades em ciência de dados, machine learning, visualização e storytelling com dados reais e aplicabilidade prática.
